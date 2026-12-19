@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+.vscode/
+__pycache__/
